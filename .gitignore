@@ -1,0 +1,18 @@
+# Compilados
+*.o
+*.a
+
+# Binario
+libft
+
+# Archivos de prueba personales
+main.c
+
+# Basura de editores
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Valgrind
+vgcore.*
